@@ -1,0 +1,31 @@
+[project]
+name = "medclarity-metrics"
+version = "0.1.0"
+description = "Evaluation metrics for the MedClarity CAC + EAT segmentation models (HSA submission analysis package)."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "nibabel>=5.4.2",
+    "numpy<2.3",
+    "pandas>=2.2,<3",
+    "pingouin>=0.6.1",
+    "pydicom>=3.0.2",
+    "pylibjpeg>=2.1.0",
+    "pylibjpeg-libjpeg>=2.4.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "tqdm>=4.67.3",
+    "pynrrd>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "lxml>=6.1.1",
+    "pytest>=8.0",
+    "python-docx>=1.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,2 @@
+kappa,ci_lo,ci_hi,se,p_value_kappa_gt_0,n_pairs,n_bootstrap,p_value_method,include_missed,n_cases,n_gt_lesions,n_detected_lesions,n_missed_lesions,n_fp_lesions
+0.94345,0.930389,0.955557,0.006394,0.0,2017,2000,"one-sided Wald z, H0: kappa <= 0, SE from bootstrap",False,350,2519,2017,502,234

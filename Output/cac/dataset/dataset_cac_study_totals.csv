@@ -1,0 +1,2 @@
+Category,Subcategory,Training_N,Test_N,Binary_Dice_pct,Binary_Dice_95CI_pct,Binary_Dice_STD_pct,Binary_Kappa_pct,Binary_Kappa_95CI_pct,ICC_AgatstonTotal_pct,ICC_AgatstonTotal_95CI_pct,Kappa_voxel_all_pct,Kappa_voxel_all_95CI_pct,Kappa_voxel_fg_pct,Kappa_voxel_fg_95CI_pct,CACDRS_kappa_qw_pct,CACDRS_kappa_qw_95CI_pct
+Overall,CAC Performance Evaluation,,341,91.06,"[88.88, 93.24]",17.68,85.98,"[82.73, 89.23]",99.86,"[100.00, 100.00]",82.98,"[79.67, 86.29]",86.02,"[82.01, 90.03]",96.01,"[92.60, 98.30]"

@@ -1,0 +1,23 @@
+Category,Subcategory,N,Percent
+ALL,Total,342,100.0
+Age,<40,14,4.09
+Age,40-49,63,18.42
+Age,50-59,126,36.84
+Age,60-69,88,25.73
+Age,70+,51,14.91
+Age,Unknown,0,0.0
+Sex,M,216,63.16
+Sex,F,116,33.92
+Sex,Unknown,10,2.92
+Race,Chinese,223,65.2
+Race,Indian,41,11.99
+Race,Malay,25,7.31
+Race,Others,42,12.28
+Race,Unknown,11,3.22
+Scanner,SIEMENS SOMATOM Definition Flash,86,25.15
+Scanner,SIEMENS SOMATOM Drive,87,25.44
+Scanner,SIEMENS SOMATOM Force,80,23.39
+Scanner,TOSHIBA Aquilion ONE,89,26.02
+Center,NHCS,89,26.02
+Center,NUH,167,48.83
+Center,TTSH,86,25.15

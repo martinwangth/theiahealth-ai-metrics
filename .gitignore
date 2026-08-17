@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.DS_Store
+*.pid
+
+# Libraries
+.venv
+venv
+node_modules
+
+# IDE-related
+.idea/**
+**/.idea/
+.vscode/**
+**/.vscode/
+
+# Unit test
+.pytest_cache/**
+
+# Local .env variables
+.env
+
+# Logs
+*.log
+**/logs/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+unittest_results.xml
+
+# Misc
+*.~lock*
+.github
+
+# Data folders
+**/Data/*
+**/Data-raw/
+

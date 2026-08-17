@@ -1,0 +1,2 @@
+Category,Subcategory,Training_N,Test_N,Dice_pct,Dice_95CI_pct,Dice_STD_pct,Kappa_pct,Kappa_95CI_pct,ICC_volume_pct,ICC_volume_95CI_pct
+Overall,EAT Performance Evaluation,,342,88.7,"[88.16, 89.24]",5.07,88.41,"[87.86, 88.96]",98.16,"[98.00, 99.00]"
